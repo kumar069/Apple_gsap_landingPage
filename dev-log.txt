@@ -3,3 +3,4 @@
 [2024-12-02 14:53] chore: add Tailwind CSS and base project structure
 [2024-12-02 21:53] feat: set up routing shell and global styles
 [2024-12-04 09:58] feat: build Navbar with Apple-style minimal layout
+[2024-12-04 19:04] feat: add Hero section markup and responsive grid
