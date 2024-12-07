@@ -4,3 +4,4 @@
 [2024-12-02 21:53] feat: set up routing shell and global styles
 [2024-12-04 09:58] feat: build Navbar with Apple-style minimal layout
 [2024-12-04 19:04] feat: add Hero section markup and responsive grid
+[2024-12-07 09:48] style: tune font stack and spacing tokens
