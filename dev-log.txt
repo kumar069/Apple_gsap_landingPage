@@ -5,3 +5,4 @@
 [2024-12-04 09:58] feat: build Navbar with Apple-style minimal layout
 [2024-12-04 19:04] feat: add Hero section markup and responsive grid
 [2024-12-07 09:48] style: tune font stack and spacing tokens
+[2024-12-07 19:10] fix: adjust mobile padding on hero section
