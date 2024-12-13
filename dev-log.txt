@@ -6,3 +6,4 @@
 [2024-12-04 19:04] feat: add Hero section markup and responsive grid
 [2024-12-07 09:48] style: tune font stack and spacing tokens
 [2024-12-07 19:10] fix: adjust mobile padding on hero section
+[2024-12-13 21:06] feat: integrate GSAP and ScrollTrigger plugin
