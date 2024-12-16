@@ -12,3 +12,4 @@
 [2024-12-16 10:00] refactor: move animation config to constants file
 [2024-12-16 12:41] feat: set up React Three Fiber canvas in ProductViewer
 [2024-12-16 14:31] feat: load MacBook 3D model with useGLTF
+[2024-12-16 16:30] feat: add studio lighting for product scene
