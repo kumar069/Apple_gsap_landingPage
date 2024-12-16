@@ -9,3 +9,4 @@
 [2024-12-13 21:06] feat: integrate GSAP and ScrollTrigger plugin
 [2024-12-13 14:25] feat: animate hero headline with staggered timeline
 [2024-12-13 19:50] feat: add scroll-linked fade for hero subtext
+[2024-12-16 10:00] refactor: move animation config to constants file
