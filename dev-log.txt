@@ -14,3 +14,4 @@
 [2024-12-16 14:31] feat: load MacBook 3D model with useGLTF
 [2024-12-16 16:30] feat: add studio lighting for product scene
 [2024-12-16 19:36] fix: correct model scale on tablet breakpoints
+[2024-12-30 10:34] feat: add MacBook 14/16 model switcher UI
