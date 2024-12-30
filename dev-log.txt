@@ -17,3 +17,4 @@
 [2024-12-30 10:34] feat: add MacBook 14/16 model switcher UI
 [2024-12-30 13:28] feat: wire Zustand store for selected product variant
 [2024-12-30 15:22] feat: animate model transition with GSAP crossfade
+[2024-12-30 18:21] perf: defer 3D model load until section in view
