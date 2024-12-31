@@ -20,3 +20,4 @@
 [2024-12-30 18:21] perf: defer 3D model load until section in view
 [2024-12-31 21:45] feat: build Showcase section with GSAP horizontal scroll
 [2024-12-31 15:42] feat: add Highlights cards with scroll-triggered reveal
+[2024-12-31 19:36] feat: implement Features grid with icon animations
