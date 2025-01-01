@@ -21,3 +21,4 @@
 [2024-12-31 21:45] feat: build Showcase section with GSAP horizontal scroll
 [2024-12-31 15:42] feat: add Highlights cards with scroll-triggered reveal
 [2024-12-31 19:36] feat: implement Features grid with icon animations
+[2025-01-01 10:09] fix: resolve overflow on small-screen showcase track
