@@ -26,3 +26,4 @@
 [2025-01-01 15:11] feat: build Footer with anchor links and social icons
 [2025-01-01 21:34] style: polish gradients and glassmorphism on hero
 [2025-01-01 19:55] docs: write README with setup and demo notes
+[2025-01-02 09:09] chore: tighten ESLint rules for hooks and refresh
